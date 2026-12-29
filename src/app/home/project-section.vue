@@ -33,7 +33,7 @@ const projects: Project[] = [
             'This project is not affiliated with, endorsed by, or connected to ABA Bank. All trademarks, logos, and brand names belong to their respective owners.',
         image: 'https://raw.githubusercontent.com/horlengg/AbaHomeScreenClone/refs/heads/dev/demo.webp',
         imageAlt: 'ABA Bank home screen clone demo',
-        tech: ['Flutter'],
+        tech: ['SwiftUI',"UIKit"],
         apkUrl: 'https://tsfr.io/join/7fssxq?id=11166281',
         repoUrl: 'https://github.com/horlengg/AbaHomeScreenClone',
     },
