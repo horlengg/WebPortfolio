@@ -20,7 +20,7 @@ const projects: Project[] = [
         ],
         image: 'https://github.com/horlengg/storage_repo/blob/dev/project-demo/implement-transaction-voice-alert-ios.webp?raw=true',
         imageAlt: 'Pay Sound iOS app demo',
-        tech: ['SwiftUI',"UIKit"],
+        tech: ['SwiftUI'],
         caseStudyUrl: 'https://horleng.vercel.app/blogs/implement-transaction-voice-alert-ios',
         repoUrl: 'https://github.com/horlengg/ImplTransactionVoiceAlert',
     },
