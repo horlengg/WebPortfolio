@@ -20,7 +20,7 @@ const projects: Project[] = [
         ],
         image: 'https://github.com/horlengg/storage_repo/blob/dev/project-demo/implement-transaction-voice-alert-ios.webp?raw=true',
         imageAlt: 'Pay Sound iOS app demo',
-        tech: ['SwiftUI', 'PSOLA Algorithm'],
+        tech: ['SwiftUI'],
         caseStudyUrl: 'https://horleng.vercel.app/blogs/implement-transaction-voice-alert-ios',
         repoUrl: 'https://github.com/horlengg/ImplTransactionVoiceAlert',
     },
@@ -31,11 +31,11 @@ const projects: Project[] = [
         ],
         disclaimer:
             'This project is not affiliated with, endorsed by, or connected to ABA Bank. All trademarks, logos, and brand names belong to their respective owners.',
-        image: 'https://raw.githubusercontent.com/horlengg/clone_aba_bank_flutter/dev/aba_clone_ui_demo.png',
+        image: 'https://raw.githubusercontent.com/horlengg/AbaHomeScreenClone/refs/heads/dev/demo.webp',
         imageAlt: 'ABA Bank home screen clone demo',
         tech: ['Flutter'],
         apkUrl: 'https://tsfr.io/join/7fssxq?id=11166281',
-        repoUrl: 'https://github.com/horlengg/clone_aba_bank_flutter',
+        repoUrl: 'https://github.com/horlengg/AbaHomeScreenClone',
     },
     {
         title: 'Barcode Scanner',
