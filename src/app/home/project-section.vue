@@ -20,14 +20,14 @@ const projects: Project[] = [
         ],
         image: 'https://github.com/horlengg/storage_repo/blob/dev/project-demo/implement-transaction-voice-alert-ios.webp?raw=true',
         imageAlt: 'Pay Sound iOS app demo',
-        tech: ['SwiftUI'],
+        tech: ['SwiftUI',"UIKit"],
         caseStudyUrl: 'https://horleng.vercel.app/blogs/implement-transaction-voice-alert-ios',
         repoUrl: 'https://github.com/horlengg/ImplTransactionVoiceAlert',
     },
     {
         title: 'ABA Home Screen Clone',
         description: [
-            'This project contains a UI clone of the ABA Bank mobile application, built for learning and practice purposes. The project focuses on recreating the visual design, layout, and swipe menu widget flow of the ABA app using cross platform technologies.',
+            'This project contains a UI clone of the ABA Bank mobile application, built for learning and practice purposes. The project focuses on recreating the visual design, layout, and swipe menu widget flow of the ABA app using native iOS technologies.',
         ],
         disclaimer:
             'This project is not affiliated with, endorsed by, or connected to ABA Bank. All trademarks, logos, and brand names belong to their respective owners.',
